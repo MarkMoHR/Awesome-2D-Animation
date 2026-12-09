@@ -137,6 +137,7 @@ A collection of tools, datasets and papers about inbetweening and 2D animation.
 | [Dynamic Typography: Bringing Text to Life via Video Diffusion Prior](https://arxiv.org/abs/2404.11614) | ICCV 2025 | curve | [[project]](https://animate-your-word.github.io/demo/) [[code]](https://github.com/zliucz/animate-your-word) |
 | [Multi-Object Sketch Animation by Scene Decomposition and Motion Planning](https://arxiv.org/abs/2503.19351) | ICCV 2025 | stroke | [[webpage]](https://rucmm.github.io/MoSketch/) [[code]](https://github.com/jyliu-98/MoSketch) |
 | [Multi-Object Sketch Animation with Grouping and Motion Trajectory Priors](https://arxiv.org/abs/2508.15535) | MM 2025 | stroke | [[webpage]](https://hjc-owo.github.io/GroupSketchProject/) [[code]](https://github.com/Yukinonooo/GroupSketch) |
+| [Multi-Object Vector Sketch Animation via Occlusion Resolution and Motion Planning Choreography](https://arxiv.org/abs/2612.05301) | WACV 2027 | stroke | [[webpage]](https://actrinh.github.io/OmniScribble/) |
 
 - Color image
 
